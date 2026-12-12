@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./android/app/src/main/kotlin/com/example/flutter_application_1/public/fonts/fa-solid-700.ttf"],
+      "args": ["./lib/designData/controller/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
